@@ -45,6 +45,7 @@ function App() {
             <Route path="/contact" element={<Contact mode={mode} />} />
             <Route path="/textChef" element={<AppForm showAlert={showAlert} heading="Enter the text to analyze below" mode={mode} />} />
             <Route path="/home" element={<AppForm showAlert={showAlert} heading="Enter the text to analyze below" mode={mode} />} />
+            <Route path="/" element={<AppForm showAlert={showAlert} heading="Enter the text to analyze below" mode={mode} />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </div>
