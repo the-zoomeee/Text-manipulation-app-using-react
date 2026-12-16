@@ -1,10 +1,10 @@
 import './App.css';
-import AppForm from './pages/Home';
+import AppForm from './Pages/Home';
 import Navbar from './components/Navbar';
 import Alert from './components/Alert';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import NotFound from './pages/NotFound';
+import About from './Pages/about';
+import Contact from './Pages/Contact';
+import NotFound from './Pages/NotFound';
 import React, { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
