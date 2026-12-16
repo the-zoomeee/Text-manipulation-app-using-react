@@ -1,4 +1,5 @@
-# TextChef
+# TextChef 
+[![View on DevLib](https://devlib.onrender.com/api/badge/textchef.svg)](https://devlib.onrender.com/project/textchef)
 
 TextChef is a simple text manipulation tool built using React. It allows users to perform various operations on text such as clearing, copying, pasting, converting to uppercase or lowercase, and removing extra spaces. Additionally, it provides a summary of the text including the number of lines, words, and characters.
 
